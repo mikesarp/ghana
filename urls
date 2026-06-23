@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Peace FM",
+    "url": "https://peacefm.peacefmonline.com:8000/stream"
+  },
+  {
+    "id": 2,
+    "name": "Citi FM",
+    "url": "https://citifm.citifmonline.com:8000/stream"
+  },
+  {
+    "id": 3,
+    "name": "Joy FM",
+    "url": "https://joyfm.multimediaghana.com:8000/stream"
+  },
+  {
+    "id": 4,
+    "name": "Adom FM",
+    "url": "https://adomfm.multimediaghana.com:8020/stream"
+  },
+  {
+    "id": 5,
+    "name": "YFM Accra",
+    "url": "https://yfm.yfmghana.com:8000/stream_accra"
+  },
+  {
+    "id": 6,
+    "name": "Keystone FM",
+    "url": "https://stream.keystonefm.com:8000/live"
+  },
+  {
+    "id": 7,
+    "name": "Starr FM",
+    "url": "https://starrfm.starrfmonline.com:8000/live"
+  },
+  {
+    "id": 8,
+    "name": "Okay FM",
+    "url": "https://okayfm.peacefmonline.com:8000/stream"
+  },
+  {
+    "id": 9,
+    "name": "Onua FM",
+    "url": "https://onuasports.com/stream"
+  },
+  {
+    "id": 10,
+    "name": "Angel FM Accra",
+    "url": "https://angelfm.live/accra_hq"
+  },
+  {
+    "id": 11,
+    "name": "Kessben FM",
+    "url": "https://kessbenfm.com:8040/stream"
+  },
+  {
+    "id": 12,
+    "name": "Asaase Radio",
+    "url": "https://asaaseradio.live/stream"
+  }
+]
