@@ -433,10 +433,5 @@
     "id": "87",
     "name": "Zaa Radio",
     "url": "http://stream.zaaradio.com:60700/Zaa"
-  },
-  {
-    "id": "88",
-    "name": "broken station",
-    "url": "http://stream.zao.com:60/Zaa"
   }
 ]
